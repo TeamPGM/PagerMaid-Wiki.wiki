@@ -6,9 +6,6 @@ a.您在使用本项目代码时即表示您已经同意本隐私协议并且允
 b.本项目代码完全遵循此隐私政策，您可以随时在此项目中审查我们的源代码。    
 c.本项目无法承诺 Userbot 行为不会被 Telegram 官方滥权，也无法承诺所有功能能在自建项目上成功运行。    
 d.使用 Userbot 所带来的损失或可能产生的任何责任由搭建者自行承担。
-## 特别提醒
-由于 Userbot 的特殊性，请不要相信任何能够免费提供服务器给您搭建的人。    
-尤其是需要保护好 `pagermaid.session` 文件，任何拥有此文件的人都可以进行包括读取聊天记录、修改二次验证密码、更改手机号等敏感操作。
 ## 搭建
 ### 一键脚本
 ```
@@ -22,3 +19,20 @@ wget https://raw.githubusercontent.com/TeamPGM/PagerMaid-Pyro/development/utils/
 [Linux (Ubuntu/Debian)](https://owo.cab/32)    
 [Windows](https://owo.cab/72)    
 [Docker](https://blog.ixiaocai.net/2022/05/28/PagerMaid-ARM-Docker.html)
+## 特别提醒
+由于 Userbot 的特殊性，请不要相信任何能够免费提供服务器给您搭建的人。    
+尤其是需要保护好 `pagermaid.session` 文件，任何拥有此文件的人都可以进行包括读取聊天记录、修改二次验证密码、更改手机号等敏感操作。
+## 基本功能
+### 基础命令
+#### `help`    
+显示命令列表或单个命令的帮助。    
+使用方法：`,help` `,help <命令>`    
+#### `apt`
+用于管理安装到 PagerMaid 的插件。
+使用方法：`,apt {update|search|show|status|install|remove|enable|disable|upload|export} <插件名称/文件>`    
+#### `update`
+用于更新 PagerMaid 。    
+使用方法：`,update`
+### 插件仓库
+[Github](https://github.com/TeamPGM/PagerMaid_Plugins_Pyro)
+仓库中文件夹名称即为插件名称，可以直接通过 [apt 命令](https://github.com/TeamPGM/PagerMaid-Wiki/wiki#apt) 安装
