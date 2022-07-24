@@ -28,7 +28,7 @@ wget https://raw.githubusercontent.com/TeamPGM/PagerMaid-Pyro/development/utils/
 显示命令列表或单个命令的帮助。    
 使用方法：`,help` `,help <命令>`    
 #### `apt`
-用于管理安装到 PagerMaid 的插件。
+用于管理安装到 PagerMaid 的插件。    
 使用方法：`,apt {update|search|show|status|install|remove|enable|disable|upload|export} <插件名称/文件>`    
 #### `update`
 用于更新 PagerMaid 。    
