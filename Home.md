@@ -35,4 +35,4 @@ wget https://raw.githubusercontent.com/TeamPGM/PagerMaid-Pyro/development/utils/
 使用方法：`,update`
 ### 插件仓库
 [Github](https://github.com/TeamPGM/PagerMaid_Plugins_Pyro)
-仓库中文件夹名称即为插件名称，可以直接通过 [apt 命令](https://github.com/TeamPGM/PagerMaid-Wiki/wiki#apt) 安装
+仓库中文件夹名称即为插件名称，可以直接通过 [apt 命令](https://github.com/TeamPGM/PagerMaid-Wiki/wiki#apt) 安装。
