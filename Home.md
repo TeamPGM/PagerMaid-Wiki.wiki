@@ -8,13 +8,15 @@ c.本项目无法承诺 Userbot 行为不会被 Telegram 官方滥权，也无�
 d.使用 Userbot 所带来的损失或可能产生的任何责任由搭建者自行承担。
 ## 搭建
 ### 一键脚本
+Linux:
 ```
 wget https://cdn.staticaly.com/gh/TeamPGM/PagerMaid-Pyro/development/utils/install.sh -O install.sh&& chmod +x install.sh && bash install.sh
 ```
-Docker：
+Docker:
 ```
 wget https://raw.githubusercontent.com/TeamPGM/PagerMaid-Pyro/development/utils/docker.sh -O docker.sh && chmod +x docker.sh && bash docker.sh
 ```
+>一键脚本出现任何问题请转手动搭建。
 ### 手动搭建
 [Linux (Ubuntu/Debian)](https://owo.cab/32)    
 [Windows](https://owo.cab/72)    
