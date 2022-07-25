@@ -37,7 +37,7 @@ wget https://raw.githubusercontent.com/TeamPGM/PagerMaid-Pyro/development/utils/
 使用方法：`,update`
 ### 插件
 #### 插件仓库
-[Github](https://github.com/TeamPGM/PagerMaid_Plugins_Pyro)
+[Github](https://github.com/TeamPGM/PagerMaid_Plugins_Pyro)    
 仓库中文件夹名称即为插件名称，可以直接通过 `,apt install <插件名称>` 命令安装。
 #### 常见问题
 如安装插件后遇到插件加载失败的情况，请按照以下步骤解决：    
