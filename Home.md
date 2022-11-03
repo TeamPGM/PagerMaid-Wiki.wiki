@@ -41,9 +41,9 @@ wget https://raw.githubusercontent.com/TeamPGM/PagerMaid-Pyro/development/utils/
 仓库中文件夹名称即为插件名称，可以直接通过 `,apt install <插件名称>` 命令安装。
 #### 常见问题
 如安装插件后遇到插件加载失败的情况，请按照以下步骤解决：    
-1.重新安装插件。
-2.使用 `,restart` 命令使程序重启。
-3.在任意对话中发送 `,sh rm -rf ./plugins/*` 删除全部插件，然后重新安装插件。
-4.检查环境 Python 版本是否为 `Python 3.8+` 。
-5.重新搭建 PagerMaid-Pyro 。
+1.重新安装插件。  
+2.使用 `,restart` 命令使程序重启。  
+3.在任意对话中发送 `,sh rm -rf ./plugins/*` 删除全部插件，然后重新安装插件。  
+4.检查环境 Python 版本是否为 `Python 3.8+` 。  
+5.重新搭建 PagerMaid-Pyro 。  
 如仍然不能解决，请前往 [PagerMaid Telegram 群组](https://t.me/PagerMaid_Pyro) 反馈。
